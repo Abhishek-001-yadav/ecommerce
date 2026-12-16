@@ -75,8 +75,6 @@ Original project by Abdelrahman Aboalkhair.
 
 The storefront is hosted on Vercel with **`NEXT_PUBLIC_DEMO_MODE=true`** — a full in-browser mock (no API/database):
 
-**https://open-source-ecommerce.abdalrahman-aboalkhair.work**
-
 - Browse catalog, **sign in** (quick demo accounts on the sign-in page), use **cart**, **mock checkout**, **orders**, and the **admin dashboard**.
 - Data is simulated and stored in `localStorage` until you clear site data.
 - **Live chat** is disabled on the hosted demo (requires Socket.IO + API). Run locally for chat.
